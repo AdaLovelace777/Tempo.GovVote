@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "A mobile governance platform would greatly expand the governance access to more Cardano holders. This allows a greater number of people to participate, as I do believe the future of crypto is on mobile phones, as we spend crypto more frequently in public. Although Tempo.Vote hasn't successfully delivered on funding requests before—their earlier Project Catalyst proposal for 80k Ada failed, this is not the reason for voting No. The reason is the unspecific proposal. Given that, I'd be cautious. Unless they can show strong proof they've delivered or can deliver on this one. Some things they could add to get my vote -\n\nShow proof of delivery- Demonstrate they’ve already shipped features they promised before (screenshots, live demos, user numbers).\n\nPublish uptime stats for their independent infrastructure.\n\nProvide a transparent budget breakdown\n\nInstead of just “Infrastructure 200k ADA / Development 180k ADA,” break down what each line covers (servers, developers’ hours, salaries, etc.).\n\nShow how the cost compares to similar Cardano governance tools.\n\nStart smaller\n\nRequest a smaller amount first (e.g., 100–150k ADA) as a pilot, then ask for more after showing results.\n\nInclude community endorsements\n\nQuotes or votes of confidence from known DReps, stake pool operators, or governance tool developers.\n\nMake the Lending Pool feature concrete\n\nShow mockups, technical feasibility, and a clear risk plan for lending 100k ADA per governance action submission."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
